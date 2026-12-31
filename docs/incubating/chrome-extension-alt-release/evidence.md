@@ -1,3 +1,5 @@
+Source: `docs/devlog.md` in the Vimish repo, https://github.com/jigargosar/vimish (private, branch `claude/vim-keys-1x8ej1`).
+
 Raw notes for the post about Chrome hiding the Alt release. Key logs, what was tried, what Chrome's source says, and what other extensions do. All of it is from 2026-12-31, on Windows with Chrome 159.
 
 **Confirmed** means seen in a log or read in source code. **Guess** means not checked.

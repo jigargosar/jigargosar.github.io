@@ -1,3 +1,5 @@
+Source: `docs/devlog.md` in the Vimish repo, https://github.com/jigargosar/vimish (private, branch `claude/vim-keys-1x8ej1`).
+
 Raw notes for a post about building software with an AI assistant that can't touch the files on your PC. No draft yet. All of it is from 2026-12-31, from building a personal Chrome extension called Vimish.
 
 =============== The situation
