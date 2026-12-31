@@ -100,12 +100,12 @@ I read what each one says about itself. I haven't run them side by side.
 | Extension | Moving | Jumping | Notes |
 | --- | --- | --- | --- |
 | [QuicKey](https://chromewebstore.google.com/detail/quickey-%E2%80%93-the-quick-tab-s/ldlghkoiihaelfnggonhjnfiabmaficg) | Alt+Q, then Q with Alt held | Release Alt | Up to 50 recent tabs, plus search. Its [older GitHub page](https://github.com/fwextensions/QuicKey) says W, "due to limitations in the Chrome platform" |
-| [Popup Tab Switcher](https://chromewebstore.google.com/detail/popup-tab-switcher/cehdjppppegalmaffcdffkkpmoflfhkc) | Alt+Y, then Y with Alt held | Release Alt | Not on the Web Store. On Settings, New tab and History it goes to the previous tab without a list. Uses a timer when the page has no focus |
+| [Popup Tab Switcher](https://chromewebstore.google.com/detail/popup-tab-switcher/cehdjppppegalmaffcdffkkpmoflfhkc) | Alt+Y, then Y with Alt held | Release Alt | Doesn't work on Chrome Web Store pages. On Settings, New tab and History it goes to the previous tab without a list. Uses a timer when the page has no focus |
 | [CLUT](https://chromewebstore.google.com/detail/clut-cycle-last-used-tabs/cobieddmkhhnbeldhncnfcgcaccmehgn) | Alt+W or Alt+S | Timers between presses | Its page mentions no list |
-| [AltCue](https://chromewebstore.google.com/detail/altcue-tab-switcher/kdlbchidplmkbcihfjgambelnaaaienc) | Alt+Q, then Q | Not stated | 5 recent tabs |
+| [AltCue](https://chromewebstore.google.com/detail/altcue-tab-switcher/kdlbchidplmkbcihfjgambelnaaaienc) | Alt+Q, then Q | Not stated | 5 recent tabs, more or fewer with the arrow keys |
 | Vimish (mine) | Alt+Q, then Q with Alt held | Release Alt | Needs the script on Chrome 159 |
 
-Checked on December 31, 2026. For the first three, I read store pages as saved in October 2026.
+Checked on December 31, 2026. For QuicKey, Popup Tab Switcher and CLUT, I read store pages as saved in October 2026.
 
 QuicKey describes the same gesture as mine, with no helper script, so check it first if you want something ready-made.
 
